@@ -1,9 +1,9 @@
 <!--
-  GitHub profile README for potato-20.  Updated 2026-09-10.
+  GitHub profile README for potato-20.  Updated 2026-11-29.
 -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=00C853&background=00000000&center=true&vCenter=true&width=700&height=42&lines=Information+Security+Research+%26+Engineering;Mobile+%C2%B7+Web+%C2%B7+API+%C2%B7+Network+VAPT;I+build+the+tooling+I+pentest+with;OSS%3A+drozer+%C2%B7+MobSF+%C2%B7+nuclei+%C2%B7+prowler" alt="What I do"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=00C853&background=00000000&center=true&vCenter=true&width=700&height=42&lines=Information+Security+Research+%26+Engineering;Mobile+%C2%B7+Web+%C2%B7+API+%C2%B7+Network+VAPT;I+build+the+tooling+I+pentest+with;Open-sourced+Verdict%3A+human-gated+AI+pentesting;OSS%3A+drozer+%C2%B7+MobSF+%C2%B7+nuclei+%C2%B7+prowler" alt="What I do"/>
 </p>
 
 <br>
@@ -22,16 +22,17 @@
 <br>
 
 <p align="center">
-  <img src="assets/whoami.svg?v=4" width="100%" alt="mayank@kali:~$ whoami --verbose — Security Researcher & Engineer · status: ACTIVE"/>
+  <img src="assets/whoami.svg?v=5" width="100%" alt="mayank@kali:~$ whoami --verbose — Security Researcher & Engineer · status: ACTIVE"/>
 </p>
 
 <br>
 
 > Security researcher and engineer running manual and
 > automated penetration tests across **web, API, network, and mobile** targets for
-> government and enterprise clients. I build security tooling in Python — currently
-> building an **automated mobile (Android & iOS) penetration-testing agent** — and
-> I contribute upstream to the tools I actually use: **drozer, MobSF, nuclei-templates**.
+> government and enterprise clients. I build security tooling in Python: I open-sourced
+> **[Verdict](https://github.com/PT-Tool/VerdictPT-MCP)**, a human-gated AI pentesting
+> MCP server, and I'm building an **automated mobile (Android & iOS) penetration-testing agent**.
+> I also contribute upstream to the tools I actually use: **drozer, MobSF, nuclei-templates**.
 
 <br>
 <br>
@@ -58,7 +59,44 @@
 
 <br>
 
-### `[ 02 ]`&nbsp;&nbsp; flagship project
+### `[ 02 ]`&nbsp;&nbsp; open-source tool: verdict
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/PT-Tool/VerdictPT-MCP"><img src="assets/verdict.svg?v=1" width="100%" alt="Verdict: you approve every action; your AI console drives the Verdict MCP server, which runs 25+ security tools through ordered, gated stages from recon to report; the report separates findings proven with a PoC from unvalidated candidates."/></a>
+</p>
+
+<br>
+
+**[Verdict](https://github.com/PT-Tool/VerdictPT-MCP): human-gated AI pentesting over MCP.**
+An MCP server that lets an AI console (**Claude Code**, **OpenCode** or **Command Code**) run a
+pentest across **25+ security tools** while a human approves every action.
+
+- **Propose first, run on your yes:** every executing tool first returns only a proposal (stage, tool, target, exact command); the server runs nothing until a second call carries `approved=true`, which the console sends after you answer `y`
+- **Scope + audit trail:** `scope.txt` is the authorization record, checked by every tool that scans or probes a target; every proposal and approval is logged
+- **Ordered stages, recon → report:** recon · discovery · sweep · white-box · validation · triage · fix-PR · report; out-of-order runs are refused, and a stage is never skipped silently, only marked N/A with a recorded reason
+- **Proof, not claims:** a finding is marked validated only with recorded evidence (PoC commands and output, or a Strix validation report); every other candidate is kept in its own report section, labelled unvalidated
+- **One brain, zero API keys:** the console does all the reasoning; the tools run deterministic CLI modes with no model, key or login of their own
+
+<br>
+
+<p align="left">
+  <a href="https://github.com/PT-Tool/VerdictPT-MCP"><img src="https://img.shields.io/badge/source-open-00C853?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="source: open"/></a>
+  &nbsp;
+  <a href="https://github.com/PT-Tool/VerdictPT-MCP/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-00C853?style=for-the-badge&labelColor=0d1117" alt="license: MIT"/></a>
+  &nbsp;
+  <a href="https://github.com/PT-Tool/VerdictPT-MCP#build-on-verdict"><img src="https://img.shields.io/badge/PRs-welcome-00E5FF?style=for-the-badge&labelColor=0d1117" alt="PRs welcome"/></a>
+</p>
+
+<br>
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:00C853&height=2&section=header" width="100%" alt="---"/>
+
+<br>
+
+### `[ 03 ]`&nbsp;&nbsp; in development: mobile pentesting agent
 
 <br>
 
@@ -86,7 +124,7 @@
 
 <br>
 
-### `[ 03 ]`&nbsp;&nbsp; open-source contributions
+### `[ 04 ]`&nbsp;&nbsp; open-source contributions
 
 <br>
 
@@ -112,8 +150,8 @@
 | **ReversecLabs / drozer** | [#500](https://github.com/ReversecLabs/drozer/pull/500) | Fix infinite loop in `fs.md5sum` / `fs.sha1sum` on Python 3 | open |
 | **ReversecLabs / drozer** | [#499](https://github.com/ReversecLabs/drozer/pull/499) | Add initial `pytest` unit-test suite + CI | open |
 | **nmap** | [#3379](https://github.com/nmap/nmap/pull/3379) | NATS server version detection (+ MongoDB mis-ID fix) | open |
-| **sqlmap** | [#6067](https://github.com/sqlmapproject/sqlmap/pull/6067) | CockroachDB error-based fingerprints (PostgreSQL fork) | open |
 | **OWASP CRS** | [#4655](https://github.com/coreruleset/coreruleset/pull/4655) | Decode URL-encoded payloads in header RCE rules | open |
+| **sqlmap** | [#6067](https://github.com/sqlmapproject/sqlmap/pull/6067) | CockroachDB error-based fingerprints (PostgreSQL fork) | closed |
 | **sensepost / objection** | [#807](https://github.com/sensepost/objection/pull/807) | Require Python >=3.11 (fixes tomllib import) | closed |
 
 </div>
@@ -133,7 +171,30 @@
 
 <br>
 
-### `[ 04 ]`&nbsp;&nbsp; skills
+### `[ 05 ]`&nbsp;&nbsp; research &amp; writing
+
+<br>
+
+<div align="center">
+
+| Published | Write-up | Area |
+|---|---|---|
+| Sep 2025 | [**Fixing “Developer Disk Image Required” with libimobiledevice on macOS (Without Xcode)**](https://medium.com/@myank2082/fixing-developer-disk-image-required-with-libimobiledevice-on-macos-without-xcode-86e85b32407e)<br><sub>Building libimobiledevice on macOS and mounting the matching Developer Disk Image by hand, so app enumeration works without Xcode</sub> | iOS tooling |
+| Jan 2025 | [**Spotify’s $60,000+ Security Flaw: Anyone Can Get Student Discounts for Free**](https://infosecwriteups.com/spotifys-60-000-security-flaw-anyone-can-get-student-discounts-for-free-53050d6b7e35)<br><sub>A weak verification step in the student-discount flow, how it is abused and how to fix it · <i>InfoSec Write-ups</i></sub> | business logic |
+| Oct 2024 | [**Breaking Barriers: Defeating OWASP Core Rule Set in real-world**](https://medium.com/@myank2082/breaking-barriers-defeating-owasp-core-rule-set-in-xss-attacks-56e3e24ac0e1)<br><sub>Crafting an XSS payload that slips past the regex rules of an OWASP CRS-protected WAF</sub> | WAF bypass · XSS |
+
+</div>
+
+<p align="center"><sub>All write-ups on <a href="https://medium.com/@myank2082">Medium</a></sub></p>
+
+<br>
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:00C853&height=2&section=header" width="100%" alt="---"/>
+
+<br>
+
+### `[ 06 ]`&nbsp;&nbsp; skills
 
 <br>
 
@@ -168,12 +229,12 @@
 
 <br>
 
-### `[ 05 ]`&nbsp;&nbsp; stats
+### `[ 07 ]`&nbsp;&nbsp; stats
 
 <br>
 
 <p align="center">
-  <img src="assets/stats.svg?v=14" width="100%" alt="stats — commits, repos contributed, upstream OSS PRs"/>
+  <img src="assets/stats.svg?v=15" width="100%" alt="stats — commits, repos contributed, upstream OSS PRs"/>
 </p>
 
 <br>

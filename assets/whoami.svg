@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="100%" role="img" aria-label="whoami">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="100%" role="img" aria-label="whoami">
 <style>text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;}.g{opacity:0;animation:fade 1s ease-out .1s forwards;}@keyframes fade{to{opacity:1;}}.pulse{animation:pulse 2.1s ease-in-out infinite;}@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.62;}}</style>
 <defs><filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="0.5" y="0.5" width="919" height="319" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="919" height="349" rx="12" fill="#0d1117" stroke="#30363d"/>
 <circle cx="26" cy="22" r="5.5" fill="#ff5f57"/><circle cx="46" cy="22" r="5.5" fill="#febc2e"/><circle cx="66" cy="22" r="5.5" fill="#28c840"/>
 <text x="92" y="27" font-size="14" xml:space="preserve"><tspan fill="#00ff41">mayank@kali</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#00E5FF">~</tspan><tspan fill="#6e7681">$ </tspan><tspan fill="#c9d1d9">whoami --verbose</tspan></text>
 <line x1="0" y1="46" x2="920" y2="46" stroke="#30363d"/>
@@ -19,17 +19,20 @@
 <text x="30" y="178" font-size="15" fill="#00E5FF">building</text>
 <text x="128" y="178" font-size="15" fill="#6e7681">:</text>
 <text x="148" y="178" font-size="15" fill="#c9d1d9">automated mobile pentesting agent</text>
-<text x="30" y="208" font-size="15" fill="#00E5FF">stack</text>
+<text x="30" y="208" font-size="15" fill="#00E5FF">shipped</text>
 <text x="128" y="208" font-size="15" fill="#6e7681">:</text>
-<text x="148" y="208" font-size="15" fill="#c9d1d9">Python &#183; Frida &#183; Burp &#183; Ghidra &#183; Docker</text>
-<text x="30" y="238" font-size="15" fill="#00E5FF">systems</text>
+<text x="148" y="208" font-size="15" fill="#c9d1d9">Verdict &#183; human-gated AI pentesting over MCP (open source)</text>
+<text x="30" y="238" font-size="15" fill="#00E5FF">stack</text>
 <text x="128" y="238" font-size="15" fill="#6e7681">:</text>
-<text x="148" y="238" font-size="15" fill="#c9d1d9">Kali &#183; Parrot &#183; Debian &#183; macOS &#183; Windows</text>
-<text x="30" y="268" font-size="15" fill="#00E5FF">location</text>
+<text x="148" y="238" font-size="15" fill="#c9d1d9">Python &#183; Frida &#183; Burp &#183; Ghidra &#183; Docker</text>
+<text x="30" y="268" font-size="15" fill="#00E5FF">systems</text>
 <text x="128" y="268" font-size="15" fill="#6e7681">:</text>
-<text x="148" y="268" font-size="15" fill="#c9d1d9">India</text>
-<text x="30" y="298" font-size="15" fill="#00E5FF">status</text>
+<text x="148" y="268" font-size="15" fill="#c9d1d9">Kali &#183; Parrot &#183; Debian &#183; macOS &#183; Windows</text>
+<text x="30" y="298" font-size="15" fill="#00E5FF">location</text>
 <text x="128" y="298" font-size="15" fill="#6e7681">:</text>
-<text x="148" y="298" font-size="15" font-weight="700" fill="#39ff14" filter="url(#glow)" class="pulse">[ ACTIVE ]</text>
-<text x="244" y="298" font-size="15" fill="#c9d1d9">&#8212; open to research &amp; collab</text>
+<text x="148" y="298" font-size="15" fill="#c9d1d9">India</text>
+<text x="30" y="328" font-size="15" fill="#00E5FF">status</text>
+<text x="128" y="328" font-size="15" fill="#6e7681">:</text>
+<text x="148" y="328" font-size="15" font-weight="700" fill="#39ff14" filter="url(#glow)" class="pulse">[ ACTIVE ]</text>
+<text x="244" y="328" font-size="15" fill="#c9d1d9">&#8212; open to research &amp; collab</text>
 </g></svg>
