@@ -16,6 +16,8 @@
   <a href="https://medium.com/@myank2082"><img src="https://img.shields.io/badge/Medium-Writing-00C853?style=flat-square&labelColor=0d1117&logo=medium&logoColor=white" alt="Medium"/></a>
   &nbsp;&nbsp;
   <a href="https://linktr.ee/myank2082"><img src="https://img.shields.io/badge/Linktree-All_Links-00C853?style=flat-square&labelColor=0d1117&logo=linktree&logoColor=white" alt="Linktree"/></a>
+  &nbsp;&nbsp;
+  <a href="https://buymeacoffee.com/potato20"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?style=flat-square&labelColor=0d1117&logo=buymeacoffee&logoColor=FFDD00" alt="Buy Me a Coffee"/></a>
 </p>
 
 <br>
