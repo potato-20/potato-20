@@ -236,7 +236,7 @@ pentest across **25+ security tools** while a human approves every action.
 <br>
 
 <p align="center">
-  <img src="assets/stats.svg?v=16" width="100%" alt="stats — commits, repos contributed, upstream OSS PRs"/>
+  <img src="assets/stats.svg?v=17" width="100%" alt="stats — commits, repos contributed, upstream OSS PRs"/>
 </p>
 
 <br>
