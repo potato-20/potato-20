@@ -27,6 +27,8 @@ README = ROOT / "README.md"
 STATS_SVG = ROOT / "assets" / "stats.svg"
 CHART_SVG = ROOT / "assets" / "activity_chart.svg"
 CHART_DAYS = 92
+# "repos touched" on the stats card is set by hand (it includes private repos).
+REPOS_TOUCHED = 35
 
 # PRs in repos owned by these accounts are not upstream contributions.
 EXCLUDE_OWNERS = {"potato-20", "pt-tool", "cyberclub-backend"}
@@ -57,10 +59,6 @@ query($login: String!) {
         totalContributions
         weeks { contributionDays { date contributionCount } }
       }
-    }
-    repositoriesContributedTo(first: 1, includeUserRepositories: true,
-      contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, PULL_REQUEST_REVIEW, REPOSITORY]) {
-      totalCount
     }
   }
 }"""
@@ -310,7 +308,7 @@ def main() -> None:
 
     changed = []
     for path, new in (
-        (STATS_SVG, render_stats(cal["totalContributions"], user["repositoriesContributedTo"]["totalCount"],
+        (STATS_SVG, render_stats(cal["totalContributions"], REPOS_TOUCHED,
                                  len(prs), merged, names)),
         (CHART_SVG, render_chart(days)),
     ):
@@ -340,7 +338,7 @@ def main() -> None:
         README.write_bytes(text.encode("utf-8"))
         changed.append("README.md")
 
-    print(f"contributions={cal['totalContributions']} repos={user['repositoriesContributedTo']['totalCount']} "
+    print(f"contributions={cal['totalContributions']} repos={REPOS_TOUCHED} "
           f"upstream_prs={len(prs)} merged={merged} projects={len(names)} "
           f"chart={days[0][0]}..{days[-1][0]} max/day={max(v for _, v in days)}")
     print("changed: " + (", ".join(changed) if changed else "nothing"))
