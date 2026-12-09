@@ -1,0 +1,38 @@
+name: Stats
+
+on:
+  schedule:
+    - cron: "30 2 * * *"       # daily refresh, after the snake
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh stats card, activity chart and PR table
+        run: python3 scripts/update_stats.py
+        env:
+          # Optional STATS_TOKEN secret (a PAT) also counts private contributions.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git -c user.name="PT-Tool" -c user.email="pt-tool@users.noreply.github.com" \
+            commit -am "chore(stats): refresh profile stats"
+          git push
