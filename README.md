@@ -1,5 +1,5 @@
 <!--
-  GitHub profile README for potato-20.  Updated 2026-12-15.
+  GitHub profile README for potato-20.  Updated 2026-12-16.
 -->
 
 <p align="center">
@@ -236,13 +236,13 @@ pentest across **25+ security tools** while a human approves every action.
 <br>
 
 <p align="center">
-  <img src="assets/stats.svg?v=18" width="100%" alt="stats — commits, repos contributed, upstream OSS PRs"/>
+  <img src="assets/stats.svg?v=19" width="100%" alt="stats — commits, repos contributed, upstream OSS PRs"/>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/activity_chart.svg?v=7" width="100%" alt="contribution activity — contributions per day Sep–Dec 2026"/>
+  <img src="assets/activity_chart.svg?v=8" width="100%" alt="contribution activity — contributions per day Sep–Dec 2026"/>
 </p>
 
 <br>
